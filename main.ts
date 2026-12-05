@@ -287,9 +287,9 @@ ellipse(420, 330, 150, 90, WHITE, 0.07, -0.35);
 ellipse(512, 566, 172, 112, CREAM, 1, 0);
 ellipse(512, 600, 96, 62, CREAM, 1, 0);
 
-// Blush cheeks.
-ellipse(348, 548, 44, 26, BLUSH, 0.5, -0.12);
-ellipse(676, 548, 44, 26, BLUSH, 0.5, 0.12);
+// Blush cheeks: slightly larger and rosier so the pup reads warmer.
+ellipse(348, 548, 50, 30, BLUSH, 0.62, -0.12);
+ellipse(676, 548, 50, 30, BLUSH, 0.62, 0.12);
 
 // Eyes: big, round, glossy. White rim, dark glossy ball, two highlights.
 for (const ex of [400, 624]) {
